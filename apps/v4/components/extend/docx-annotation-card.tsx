@@ -69,11 +69,11 @@ function DocxAnnotationCard({
   documentTheme: DocxDocumentTheme
   meta: string
   snippet: string
-  style: React.CSSProperties
+  style: DocxCommentCardRenderProps["style"]
 }) {
   const isDarkDocument = documentTheme === "dark"
   const cardStyle: React.CSSProperties = {
-    ...style,
+    ...(style as React.CSSProperties),
     backgroundColor: isDarkDocument
       ? "rgb(24 24 27 / 0.95)"
       : "rgb(255 255 255 / 0.95)",

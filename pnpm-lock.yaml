@@ -124,14 +124,14 @@ importers:
         specifier: 2.15.0
         version: 2.15.0(preact@11.0.0-beta.0)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(svelte@5.56.3(@typescript-eslint/types@8.59.1))(vue@3.5.38(typescript@5.9.2))
       '@extend-ai/react-docx':
-        specifier: 0.15.3
-        version: 0.15.3(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        specifier: 0.15.4
+        version: 0.15.4(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@extend-ai/react-pptx':
         specifier: 0.6.2
         version: 0.6.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@extend-ai/react-xlsx':
-        specifier: 0.24.1
-        version: 0.24.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+        specifier: 0.24.4
+        version: 0.24.4(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@glideapps/glide-data-grid':
         specifier: 6.0.4-alpha24
         version: 6.0.4-alpha24(lodash@4.18.1)(marked@16.4.2)(react-dom@19.2.3(react@19.2.3))(react-responsive-carousel@3.2.23)(react@19.2.3)
@@ -1476,8 +1476,8 @@ packages:
     resolution: {integrity: sha512-ZAoA40rNMPwSm+AeHpCq8STiNAwzWLJuP8Xv4CHIc9wv/PSuExjMrmjfYNj682vW0OOiZ1HKxzvjQr9XZIisQA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@extend-ai/react-docx@0.15.3':
-    resolution: {integrity: sha512-nxVtXGvmAhxeuhVzLIjyi8lpwQLcC4YTcZ03QVE+XHNbjc1eLe6jlX88A+GBQtupQzVqgVMyahJfEcee36p0fw==}
+  '@extend-ai/react-docx@0.15.4':
+    resolution: {integrity: sha512-MaGUyuOQ6O7CGwVmsVdBNOX1xryY04d+kH1897uALY+5Y7HqswIHAz8SowsErngW7kf2qwx6UI0v8WCWELfHZA==}
     peerDependencies:
       react: '>=18'
       react-dom: '>=18'
@@ -1493,8 +1493,8 @@ packages:
       react: '>=18.2 <20'
       react-dom: '>=18.2 <20'
 
-  '@extend-ai/react-xlsx@0.24.1':
-    resolution: {integrity: sha512-ZfvslpVM9wGmJ8v2dMG8hQl8VEACMUProI7zn1vdVnv3stfWS5yOp8Yk2Aru0qK+q2FthHGKJntLQdSKxRs1wg==}
+  '@extend-ai/react-xlsx@0.24.4':
+    resolution: {integrity: sha512-KgKt+nbLVMFh2ba8W4PUhnAQ4EpgN59/+SHVgzd2kAWyF6TFDB+o9wliQjF+a6vJrZHaYsYmp8e4pL9oXNsC1A==}
     peerDependencies:
       react: '>=18'
       react-dom: '>=18'
@@ -7576,10 +7576,10 @@ snapshots:
       '@eslint/core': 0.13.0
       levn: 0.4.1
 
-  '@extend-ai/react-docx@0.15.3(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@extend-ai/react-docx@0.15.4(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@chenglou/pretext': 1.0.0
-      csstype: 3.2.3
+      csstype: 3.2.4
       fast-png: 8.0.0
       utif: 3.1.0
     optionalDependencies:
@@ -7591,7 +7591,7 @@ snapshots:
       react: 19.2.3
       react-dom: 19.2.3(react@19.2.3)
 
-  '@extend-ai/react-xlsx@0.24.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@extend-ai/react-xlsx@0.24.4(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
       csstype: 3.2.4
       fflate: 0.8.3
